@@ -4,9 +4,12 @@ build-backend = "hatchling.build"
 
 [project] 
 name = "example_package_gtdang" 
-version = "0.1.0" 
+dynamic = ["version"]
 dependencies = ["numpy"]
 readme="README.md"
 
 [project.optional-dependencies]
 test = ["pytest"]
+
+[tool.hatch]
+version.path = "src/example_package_gtdang/__init__.py"
